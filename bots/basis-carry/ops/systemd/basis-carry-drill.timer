@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily basis carry mechanics drill at 12:07 UTC (away from the 08:00 decision and the 15-minute cycles)
+
+[Timer]
+OnCalendar=*-*-* 12:07:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

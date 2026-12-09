@@ -1,0 +1,837 @@
+{
+ "period": "holdout",
+ "start": "2024-01-01T00:00:00+00:00",
+ "end": "2026-11-01T00:00:00+00:00",
+ "ideas": {
+  "A": {
+   "base_1x": {
+    "annualized_return": 0.036682,
+    "total_return": 0.103946,
+    "hurdle_annual": 0.043873,
+    "max_drawdown": 0.002683,
+    "quarters_positive": 5,
+    "quarters_total": 11,
+    "quarters": [
+     {
+      "quarter": "2024Q1",
+      "return": 0.05372
+     },
+     {
+      "quarter": "2024Q2",
+      "return": 0.027108
+     },
+     {
+      "quarter": "2024Q3",
+      "return": 0.005821
+     },
+     {
+      "quarter": "2024Q4",
+      "return": 0.013539
+     },
+     {
+      "quarter": "2025Q1",
+      "return": 0.003757
+     },
+     {
+      "quarter": "2025Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2025Q3",
+      "return": 0.0
+     },
+     {
+      "quarter": "2025Q4",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q1",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q3",
+      "return": 0.0
+     }
+    ],
+    "liquidations": 3,
+    "trades": 6,
+    "trade_log": [
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-15T01:00Z",
+      "days": 227.0,
+      "funding": 0.124332,
+      "price_pnl": 0.001492,
+      "costs": 0.004539,
+      "pnl": 0.121286,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-17T01:00Z",
+      "exit": "2025-03-03T01:00Z",
+      "days": 106.0,
+      "funding": 0.031639,
+      "price_pnl": 0.001212,
+      "costs": 0.003853,
+      "pnl": 0.028999,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-06T09:00Z",
+      "days": 218.33,
+      "funding": 0.129292,
+      "price_pnl": 0.001433,
+      "costs": 0.003937,
+      "pnl": 0.126788,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-13T09:00Z",
+      "exit": "2025-02-04T01:00Z",
+      "days": 82.67,
+      "funding": 0.032824,
+      "price_pnl": 0.001168,
+      "costs": 0.003609,
+      "pnl": 0.030382,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-16T17:00Z",
+      "days": 228.67,
+      "funding": 0.144963,
+      "price_pnl": 0.001363,
+      "costs": 0.004478,
+      "pnl": 0.141848,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-13T01:00Z",
+      "exit": "2024-12-21T01:00Z",
+      "days": 38.0,
+      "funding": 0.020634,
+      "price_pnl": 0.001472,
+      "costs": 0.003652,
+      "pnl": 0.018454,
+      "closed_at_period_end": false
+     }
+    ],
+    "per_sleeve": {
+     "BTCUSDT": 0.035357,
+     "ETHUSDT": 0.036977,
+     "SOLUSDT": 0.037713
+    }
+   },
+   "stress_2x": {
+    "annualized_return": 0.034795,
+    "total_return": 0.098598,
+    "hurdle_annual": 0.043873,
+    "max_drawdown": 0.005239,
+    "quarters_positive": 5,
+    "quarters_total": 11,
+    "quarters": [
+     {
+      "quarter": "2024Q1",
+      "return": 0.052453
+     },
+     {
+      "quarter": "2024Q2",
+      "return": 0.027108
+     },
+     {
+      "quarter": "2024Q3",
+      "return": 0.004209
+     },
+     {
+      "quarter": "2024Q4",
+      "return": 0.011883
+     },
+     {
+      "quarter": "2025Q1",
+      "return": 0.002944
+     },
+     {
+      "quarter": "2025Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2025Q3",
+      "return": 0.0
+     },
+     {
+      "quarter": "2025Q4",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q1",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q3",
+      "return": 0.0
+     }
+    ],
+    "liquidations": 3,
+    "trades": 6,
+    "trade_log": [
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-15T01:00Z",
+      "days": 227.0,
+      "funding": 0.124332,
+      "price_pnl": 0.001492,
+      "costs": 0.009078,
+      "pnl": 0.116747,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-17T01:00Z",
+      "exit": "2025-03-03T01:00Z",
+      "days": 106.0,
+      "funding": 0.031639,
+      "price_pnl": 0.001212,
+      "costs": 0.007705,
+      "pnl": 0.025146,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-06T09:00Z",
+      "days": 218.33,
+      "funding": 0.129292,
+      "price_pnl": 0.001433,
+      "costs": 0.007874,
+      "pnl": 0.122851,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-13T09:00Z",
+      "exit": "2025-02-04T01:00Z",
+      "days": 82.67,
+      "funding": 0.032824,
+      "price_pnl": 0.001168,
+      "costs": 0.007218,
+      "pnl": 0.026773,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-01-01T01:00Z",
+      "exit": "2024-08-16T17:00Z",
+      "days": 228.67,
+      "funding": 0.144963,
+      "price_pnl": 0.001363,
+      "costs": 0.008957,
+      "pnl": 0.137369,
+      "closed_at_period_end": false
+     },
+     {
+      "entry": "2024-11-13T01:00Z",
+      "exit": "2024-12-21T01:00Z",
+      "days": 38.0,
+      "funding": 0.020634,
+      "price_pnl": 0.001472,
+      "costs": 0.007304,
+      "pnl": 0.014802,
+      "closed_at_period_end": false
+     }
+    ],
+    "per_sleeve": {
+     "BTCUSDT": 0.033383,
+     "ETHUSDT": 0.035202,
+     "SOLUSDT": 0.035801
+    },
+    "decision": {
+     "checks": {
+      "beats_tbill": false,
+      "quarters_positive": false,
+      "max_drawdown": true,
+      "no_liquidations": false,
+      "min_activity": true
+     },
+     "pass": false
+    }
+   }
+  },
+  "B": {
+   "base_1x": {
+    "annualized_return": 0.038,
+    "total_return": 0.107681,
+    "hurdle_annual": 0.043873,
+    "max_drawdown": 0.014395,
+    "quarters_positive": 8,
+    "quarters_total": 11,
+    "quarters": [
+     {
+      "quarter": "2024Q1",
+      "return": -0.014395
+     },
+     {
+      "quarter": "2024Q2",
+      "return": 0.053293
+     },
+     {
+      "quarter": "2024Q3",
+      "return": 0.019128
+     },
+     {
+      "quarter": "2024Q4",
+      "return": 0.007588
+     },
+     {
+      "quarter": "2025Q1",
+      "return": 0.019783
+     },
+     {
+      "quarter": "2025Q2",
+      "return": 0.00327
+     },
+     {
+      "quarter": "2025Q3",
+      "return": 0.002977
+     },
+     {
+      "quarter": "2025Q4",
+      "return": 0.010432
+     },
+     {
+      "quarter": "2026Q1",
+      "return": 0.004796
+     },
+     {
+      "quarter": "2026Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q3",
+      "return": -0.001182
+     }
+    ],
+    "liquidations": 4,
+    "trades": 18,
+    "trade_log": [
+     {
+      "contract": "BTCUSDT_240628",
+      "entered": true,
+      "entry": "2024-03-30T08:00Z",
+      "exit": "2024-06-28T07:00Z",
+      "basis_in": 0.064468,
+      "price_pnl": 0.064451,
+      "costs": 0.003614,
+      "pnl": 0.060837,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_240927",
+      "entered": true,
+      "entry": "2024-06-29T08:00Z",
+      "exit": "2024-09-27T07:00Z",
+      "basis_in": 0.028179,
+      "price_pnl": 0.028061,
+      "costs": 0.003957,
+      "pnl": 0.024104,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_241227",
+      "entered": true,
+      "entry": "2024-09-28T08:00Z",
+      "exit": "2024-12-27T07:00Z",
+      "basis_in": 0.019283,
+      "price_pnl": 0.019257,
+      "costs": 0.004659,
+      "pnl": 0.014598,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250328",
+      "entered": true,
+      "entry": "2024-12-28T08:00Z",
+      "exit": "2025-03-28T07:00Z",
+      "basis_in": 0.031496,
+      "price_pnl": 0.031468,
+      "costs": 0.003637,
+      "pnl": 0.027831,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250627",
+      "entered": true,
+      "entry": "2025-03-29T08:00Z",
+      "exit": "2025-06-27T07:00Z",
+      "basis_in": 0.011073,
+      "price_pnl": 0.010977,
+      "costs": 0.004333,
+      "pnl": 0.006644,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250926",
+      "entered": true,
+      "entry": "2025-06-28T08:00Z",
+      "exit": "2025-09-26T07:00Z",
+      "basis_in": 0.010762,
+      "price_pnl": 0.010838,
+      "costs": 0.00384,
+      "pnl": 0.006998,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_251226",
+      "entered": true,
+      "entry": "2025-09-27T08:00Z",
+      "exit": "2025-12-26T07:00Z",
+      "basis_in": 0.016511,
+      "price_pnl": 0.016521,
+      "costs": 0.003448,
+      "pnl": 0.013073,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_260327",
+      "entered": true,
+      "entry": "2025-12-27T08:00Z",
+      "exit": "2026-03-27T07:00Z",
+      "basis_in": 0.012198,
+      "price_pnl": 0.012322,
+      "costs": 0.003396,
+      "pnl": 0.008926,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_260626",
+      "entered": false,
+      "basis_in": 0.00511
+     },
+     {
+      "contract": "BTCUSDT_260925",
+      "entered": false,
+      "basis_in": 0.007439
+     },
+     {
+      "contract": "BTCUSDT_261225",
+      "entered": true,
+      "entry": "2026-09-26T08:00Z",
+      "exit": "2026-10-31T23:00Z",
+      "basis_in": 0.012004,
+      "price_pnl": 0.00494,
+      "costs": 0.003666,
+      "pnl": 0.001274,
+      "closed_at_period_end": true
+     },
+     {
+      "contract": "ETHUSDT_240628",
+      "entered": true,
+      "entry": "2024-03-30T08:00Z",
+      "exit": "2024-06-28T07:00Z",
+      "basis_in": 0.065973,
+      "price_pnl": 0.065906,
+      "costs": 0.003813,
+      "pnl": 0.062093,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_240927",
+      "entered": true,
+      "entry": "2024-06-29T08:00Z",
+      "exit": "2024-09-27T07:00Z",
+      "basis_in": 0.02977,
+      "price_pnl": 0.029773,
+      "costs": 0.003406,
+      "pnl": 0.026367,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_241227",
+      "entered": true,
+      "entry": "2024-09-28T08:00Z",
+      "exit": "2024-12-27T07:00Z",
+      "basis_in": 0.016554,
+      "price_pnl": 0.016434,
+      "costs": 0.004271,
+      "pnl": 0.012162,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250328",
+      "entered": true,
+      "entry": "2024-12-28T08:00Z",
+      "exit": "2025-03-28T07:00Z",
+      "basis_in": 0.03198,
+      "price_pnl": 0.032033,
+      "costs": 0.00301,
+      "pnl": 0.029023,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250627",
+      "entered": true,
+      "entry": "2025-03-29T08:00Z",
+      "exit": "2025-06-27T07:00Z",
+      "basis_in": 0.010084,
+      "price_pnl": 0.01019,
+      "costs": 0.004375,
+      "pnl": 0.005815,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250926",
+      "entered": true,
+      "entry": "2025-06-28T08:00Z",
+      "exit": "2025-09-26T07:00Z",
+      "basis_in": 0.009935,
+      "price_pnl": 0.00985,
+      "costs": 0.004984,
+      "pnl": 0.004866,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_251226",
+      "entered": true,
+      "entry": "2025-09-27T08:00Z",
+      "exit": "2025-12-26T07:00Z",
+      "basis_in": 0.014923,
+      "price_pnl": 0.014883,
+      "costs": 0.003312,
+      "pnl": 0.011571,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_260327",
+      "entered": true,
+      "entry": "2025-12-27T08:00Z",
+      "exit": "2026-03-27T07:00Z",
+      "basis_in": 0.00884,
+      "price_pnl": 0.008954,
+      "costs": 0.003244,
+      "pnl": 0.00571,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_260626",
+      "entered": false,
+      "basis_in": 0.004225
+     },
+     {
+      "contract": "ETHUSDT_260925",
+      "entered": false,
+      "basis_in": 0.001879
+     },
+     {
+      "contract": "ETHUSDT_261225",
+      "entered": true,
+      "entry": "2026-09-26T08:00Z",
+      "exit": "2026-10-31T23:00Z",
+      "basis_in": 0.009238,
+      "price_pnl": 0.004652,
+      "costs": 0.003502,
+      "pnl": 0.00115,
+      "closed_at_period_end": true
+     }
+    ],
+    "per_sleeve": {
+     "BTCUSDT": 0.038651,
+     "ETHUSDT": 0.03735
+    }
+   },
+   "stress_2x": {
+    "annualized_return": 0.029946,
+    "total_return": 0.084858,
+    "hurdle_annual": 0.043873,
+    "max_drawdown": 0.015692,
+    "quarters_positive": 8,
+    "quarters_total": 11,
+    "quarters": [
+     {
+      "quarter": "2024Q1",
+      "return": -0.015692
+     },
+     {
+      "quarter": "2024Q2",
+      "return": 0.050835
+     },
+     {
+      "quarter": "2024Q3",
+      "return": 0.016679
+     },
+     {
+      "quarter": "2024Q4",
+      "return": 0.004605
+     },
+     {
+      "quarter": "2025Q1",
+      "return": 0.017577
+     },
+     {
+      "quarter": "2025Q2",
+      "return": 0.000367
+     },
+     {
+      "quarter": "2025Q3",
+      "return": 3.4e-05
+     },
+     {
+      "quarter": "2025Q4",
+      "return": 0.008181
+     },
+     {
+      "quarter": "2026Q1",
+      "return": 0.003854
+     },
+     {
+      "quarter": "2026Q2",
+      "return": 0.0
+     },
+     {
+      "quarter": "2026Q3",
+      "return": -0.002454
+     }
+    ],
+    "liquidations": 4,
+    "trades": 18,
+    "trade_log": [
+     {
+      "contract": "BTCUSDT_240628",
+      "entered": true,
+      "entry": "2024-03-30T08:00Z",
+      "exit": "2024-06-28T07:00Z",
+      "basis_in": 0.064468,
+      "price_pnl": 0.064451,
+      "costs": 0.007228,
+      "pnl": 0.057224,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_240927",
+      "entered": true,
+      "entry": "2024-06-29T08:00Z",
+      "exit": "2024-09-27T07:00Z",
+      "basis_in": 0.028179,
+      "price_pnl": 0.028061,
+      "costs": 0.007914,
+      "pnl": 0.020147,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_241227",
+      "entered": true,
+      "entry": "2024-09-28T08:00Z",
+      "exit": "2024-12-27T07:00Z",
+      "basis_in": 0.019283,
+      "price_pnl": 0.019257,
+      "costs": 0.009317,
+      "pnl": 0.009939,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250328",
+      "entered": true,
+      "entry": "2024-12-28T08:00Z",
+      "exit": "2025-03-28T07:00Z",
+      "basis_in": 0.031496,
+      "price_pnl": 0.031468,
+      "costs": 0.007275,
+      "pnl": 0.024193,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250627",
+      "entered": true,
+      "entry": "2025-03-29T08:00Z",
+      "exit": "2025-06-27T07:00Z",
+      "basis_in": 0.011073,
+      "price_pnl": 0.010977,
+      "costs": 0.008666,
+      "pnl": 0.002311,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_250926",
+      "entered": true,
+      "entry": "2025-06-28T08:00Z",
+      "exit": "2025-09-26T07:00Z",
+      "basis_in": 0.010762,
+      "price_pnl": 0.010838,
+      "costs": 0.00768,
+      "pnl": 0.003158,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_251226",
+      "entered": true,
+      "entry": "2025-09-27T08:00Z",
+      "exit": "2025-12-26T07:00Z",
+      "basis_in": 0.016511,
+      "price_pnl": 0.016521,
+      "costs": 0.006896,
+      "pnl": 0.009625,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_260327",
+      "entered": true,
+      "entry": "2025-12-27T08:00Z",
+      "exit": "2026-03-27T07:00Z",
+      "basis_in": 0.012198,
+      "price_pnl": 0.012322,
+      "costs": 0.006792,
+      "pnl": 0.00553,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "BTCUSDT_260626",
+      "entered": false,
+      "basis_in": 0.00511
+     },
+     {
+      "contract": "BTCUSDT_260925",
+      "entered": false,
+      "basis_in": 0.007439
+     },
+     {
+      "contract": "BTCUSDT_261225",
+      "entered": true,
+      "entry": "2026-09-26T08:00Z",
+      "exit": "2026-10-31T23:00Z",
+      "basis_in": 0.012004,
+      "price_pnl": 0.00494,
+      "costs": 0.007331,
+      "pnl": -0.002392,
+      "closed_at_period_end": true
+     },
+     {
+      "contract": "ETHUSDT_240628",
+      "entered": true,
+      "entry": "2024-03-30T08:00Z",
+      "exit": "2024-06-28T07:00Z",
+      "basis_in": 0.065973,
+      "price_pnl": 0.065906,
+      "costs": 0.007626,
+      "pnl": 0.05828,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_240927",
+      "entered": true,
+      "entry": "2024-06-29T08:00Z",
+      "exit": "2024-09-27T07:00Z",
+      "basis_in": 0.02977,
+      "price_pnl": 0.029773,
+      "costs": 0.006812,
+      "pnl": 0.022961,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_241227",
+      "entered": true,
+      "entry": "2024-09-28T08:00Z",
+      "exit": "2024-12-27T07:00Z",
+      "basis_in": 0.016554,
+      "price_pnl": 0.016434,
+      "costs": 0.008543,
+      "pnl": 0.007891,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250328",
+      "entered": true,
+      "entry": "2024-12-28T08:00Z",
+      "exit": "2025-03-28T07:00Z",
+      "basis_in": 0.03198,
+      "price_pnl": 0.032033,
+      "costs": 0.006021,
+      "pnl": 0.026012,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250627",
+      "entered": true,
+      "entry": "2025-03-29T08:00Z",
+      "exit": "2025-06-27T07:00Z",
+      "basis_in": 0.010084,
+      "price_pnl": 0.01019,
+      "costs": 0.00875,
+      "pnl": 0.00144,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_250926",
+      "entered": true,
+      "entry": "2025-06-28T08:00Z",
+      "exit": "2025-09-26T07:00Z",
+      "basis_in": 0.009935,
+      "price_pnl": 0.00985,
+      "costs": 0.009968,
+      "pnl": -0.000117,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_251226",
+      "entered": true,
+      "entry": "2025-09-27T08:00Z",
+      "exit": "2025-12-26T07:00Z",
+      "basis_in": 0.014923,
+      "price_pnl": 0.014883,
+      "costs": 0.006624,
+      "pnl": 0.008259,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_260327",
+      "entered": true,
+      "entry": "2025-12-27T08:00Z",
+      "exit": "2026-03-27T07:00Z",
+      "basis_in": 0.00884,
+      "price_pnl": 0.008954,
+      "costs": 0.006489,
+      "pnl": 0.002465,
+      "closed_at_period_end": false
+     },
+     {
+      "contract": "ETHUSDT_260626",
+      "entered": false,
+      "basis_in": 0.004225
+     },
+     {
+      "contract": "ETHUSDT_260925",
+      "entered": false,
+      "basis_in": 0.001879
+     },
+     {
+      "contract": "ETHUSDT_261225",
+      "entered": true,
+      "entry": "2026-09-26T08:00Z",
+      "exit": "2026-10-31T23:00Z",
+      "basis_in": 0.009238,
+      "price_pnl": 0.004652,
+      "costs": 0.007004,
+      "pnl": -0.002352,
+      "closed_at_period_end": true
+     }
+    ],
+    "per_sleeve": {
+     "BTCUSDT": 0.030522,
+     "ETHUSDT": 0.02937
+    },
+    "decision": {
+     "checks": {
+      "beats_tbill": false,
+      "quarters_positive": true,
+      "max_drawdown": true,
+      "no_liquidations": false,
+      "min_activity": true
+     },
+     "pass": false
+    }
+   }
+  }
+ }
+}

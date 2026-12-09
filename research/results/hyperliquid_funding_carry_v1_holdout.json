@@ -1,0 +1,527 @@
+{
+ "period": "holdout",
+ "start": "2025-01-01T00:00:00+00:00",
+ "end": "2026-11-01T00:00:00+00:00",
+ "costs": {
+  "base_round_trip": 0.0037,
+  "stress": 2.0
+ },
+ "base_1x": {
+  "portfolio": {
+   "entries": 6,
+   "round_trips": 8,
+   "annualized_on_deployed": 0.072319,
+   "tbill_over_deployed": 0.041583,
+   "excess_on_deployed": 0.030736,
+   "deployed_share": 0.2201,
+   "portfolio_return": 0.085552,
+   "tbill_only_return": 0.073161,
+   "years": 1.832,
+   "max_drawdown": 0.003575,
+   "liquidations": 0,
+   "rebalances": 2,
+   "quarters_positive": 7,
+   "quarters_positive_strategy_only": 4,
+   "quarters_total": 7,
+   "quarters": [
+    {
+     "quarter": "2025Q1",
+     "portfolio": 0.010923,
+     "strategy_only": 0.002434
+    },
+    {
+     "quarter": "2025Q2",
+     "portfolio": 0.011535,
+     "strategy_only": 0.003273
+    },
+    {
+     "quarter": "2025Q3",
+     "portfolio": 0.020504,
+     "strategy_only": 0.018865
+    },
+    {
+     "quarter": "2025Q4",
+     "portfolio": 0.011014,
+     "strategy_only": 0.004584
+    },
+    {
+     "quarter": "2026Q1",
+     "portfolio": 0.009046,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q2",
+     "portfolio": 0.009225,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q3",
+     "portfolio": 0.009785,
+     "strategy_only": 0.0
+    }
+   ],
+   "per_sleeve": {
+    "BTC": {
+     "entries": 2,
+     "strategy_pnl": 0.052992,
+     "deployed_share": 0.3959
+    },
+    "ETH": {
+     "entries": 2,
+     "strategy_pnl": 0.012596,
+     "deployed_share": 0.1147
+    },
+    "SOL": {
+     "entries": 2,
+     "strategy_pnl": 0.021878,
+     "deployed_share": 0.1497
+    }
+   },
+   "trade_log": [
+    {
+     "coin": "BTC",
+     "entry": "2025-01-20T14:00Z",
+     "exit": "2025-03-15T16:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 54.08,
+     "hours": 1298,
+     "funding": 0.008926,
+     "price_pnl": 0.000572,
+     "costs": 0.002197,
+     "pnl": 0.007301
+    },
+    {
+     "coin": "BTC",
+     "entry": "2025-05-12T13:00Z",
+     "exit": "2025-12-09T08:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 210.79,
+     "hours": 5059,
+     "funding": 0.047953,
+     "price_pnl": 4.5e-05,
+     "costs": 0.002307,
+     "pnl": 0.045691
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-05-12T15:00Z",
+     "exit": "2025-05-26T21:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 14.25,
+     "hours": 342,
+     "funding": 0.002605,
+     "price_pnl": 0.000176,
+     "costs": 0.002463,
+     "pnl": 0.000318
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-07-15T08:00Z",
+     "exit": "2025-07-28T00:00Z",
+     "why": "rebalance",
+     "opened_by": "signal",
+     "days": 12.67,
+     "hours": 304,
+     "funding": 0.009454,
+     "price_pnl": -0.000116,
+     "costs": 0.002837,
+     "pnl": 0.006501
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-07-17T01:00Z",
+     "exit": "2025-09-11T11:00Z",
+     "why": "rebalance",
+     "opened_by": "signal",
+     "days": 56.42,
+     "hours": 1354,
+     "funding": 0.018688,
+     "price_pnl": 0.000404,
+     "costs": 0.002843,
+     "pnl": 0.016249
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-07-28T00:00Z",
+     "exit": "2025-08-03T03:00Z",
+     "why": "signal_exit",
+     "opened_by": "rebalance",
+     "days": 6.12,
+     "hours": 147,
+     "funding": 0.000742,
+     "price_pnl": 0.000215,
+     "costs": 0.00233,
+     "pnl": -0.001374
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-08-14T06:00Z",
+     "exit": "2025-10-11T04:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 57.92,
+     "hours": 1390,
+     "funding": 0.00931,
+     "price_pnl": 0.00038,
+     "costs": 0.002222,
+     "pnl": 0.007469
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-09-11T11:00Z",
+     "exit": "2025-10-10T23:00Z",
+     "why": "signal_exit",
+     "opened_by": "rebalance",
+     "days": 29.5,
+     "hours": 708,
+     "funding": 0.003776,
+     "price_pnl": 0.003804,
+     "costs": 0.002268,
+     "pnl": 0.005311
+    }
+   ]
+  },
+  "without_best_trade": {
+   "entries": 6,
+   "round_trips": 7,
+   "annualized_on_deployed": 0.066065,
+   "tbill_over_deployed": 0.041583,
+   "excess_on_deployed": 0.024482,
+   "deployed_share": 0.2201
+  },
+  "without_eth": {
+   "entries": 4,
+   "round_trips": 5,
+   "annualized_on_deployed": 0.074913,
+   "tbill_over_deployed": 0.041647,
+   "excess_on_deployed": 0.033266,
+   "deployed_share": 0.2728,
+   "portfolio_return": 0.089785,
+   "tbill_only_return": 0.073161,
+   "years": 1.832,
+   "max_drawdown": 0.003589,
+   "liquidations": 0,
+   "rebalances": 1,
+   "quarters_positive": 7,
+   "quarters_positive_strategy_only": 4,
+   "quarters_total": 7,
+   "quarters": [
+    {
+     "quarter": "2025Q1",
+     "portfolio": 0.011076,
+     "strategy_only": 0.00365
+    },
+    {
+     "quarter": "2025Q2",
+     "portfolio": 0.011907,
+     "strategy_only": 0.004909
+    },
+    {
+     "quarter": "2025Q3",
+     "portfolio": 0.023211,
+     "strategy_only": 0.022254
+    },
+    {
+     "quarter": "2025Q4",
+     "portfolio": 0.012015,
+     "strategy_only": 0.006622
+    },
+    {
+     "quarter": "2026Q1",
+     "portfolio": 0.009046,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q2",
+     "portfolio": 0.009225,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q3",
+     "portfolio": 0.009785,
+     "strategy_only": 0.0
+    }
+   ],
+   "per_sleeve": {
+    "BTC": {
+     "entries": 2,
+     "strategy_pnl": 0.052992,
+     "deployed_share": 0.3959
+    },
+    "SOL": {
+     "entries": 2,
+     "strategy_pnl": 0.021878,
+     "deployed_share": 0.1497
+    }
+   }
+  }
+ },
+ "stress_2x": {
+  "portfolio": {
+   "entries": 6,
+   "round_trips": 8,
+   "annualized_on_deployed": 0.056223,
+   "tbill_over_deployed": 0.041583,
+   "excess_on_deployed": 0.01464,
+   "deployed_share": 0.2201,
+   "portfolio_return": 0.079063,
+   "tbill_only_return": 0.073161,
+   "years": 1.832,
+   "max_drawdown": 0.00424,
+   "liquidations": 0,
+   "rebalances": 2,
+   "quarters_positive": 7,
+   "quarters_positive_strategy_only": 4,
+   "quarters_total": 7,
+   "quarters": [
+    {
+     "quarter": "2025Q1",
+     "portfolio": 0.010191,
+     "strategy_only": 0.001701
+    },
+    {
+     "quarter": "2025Q2",
+     "portfolio": 0.010303,
+     "strategy_only": 0.002041
+    },
+    {
+     "quarter": "2025Q3",
+     "portfolio": 0.017012,
+     "strategy_only": 0.015373
+    },
+    {
+     "quarter": "2025Q4",
+     "portfolio": 0.009982,
+     "strategy_only": 0.003552
+    },
+    {
+     "quarter": "2026Q1",
+     "portfolio": 0.009046,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q2",
+     "portfolio": 0.009225,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q3",
+     "portfolio": 0.009785,
+     "strategy_only": 0.0
+    }
+   ],
+   "per_sleeve": {
+    "BTC": {
+     "entries": 2,
+     "strategy_pnl": 0.048488,
+     "deployed_share": 0.3959
+    },
+    "ETH": {
+     "entries": 2,
+     "strategy_pnl": 0.005207,
+     "deployed_share": 0.1147
+    },
+    "SOL": {
+     "entries": 2,
+     "strategy_pnl": 0.014304,
+     "deployed_share": 0.1497
+    }
+   },
+   "trade_log": [
+    {
+     "coin": "BTC",
+     "entry": "2025-01-20T14:00Z",
+     "exit": "2025-03-15T16:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 54.08,
+     "hours": 1298,
+     "funding": 0.008926,
+     "price_pnl": 0.000572,
+     "costs": 0.004394,
+     "pnl": 0.005104
+    },
+    {
+     "coin": "BTC",
+     "entry": "2025-05-12T13:00Z",
+     "exit": "2025-12-09T08:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 210.79,
+     "hours": 5059,
+     "funding": 0.047953,
+     "price_pnl": 4.5e-05,
+     "costs": 0.004615,
+     "pnl": 0.043384
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-05-12T15:00Z",
+     "exit": "2025-05-26T21:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 14.25,
+     "hours": 342,
+     "funding": 0.002605,
+     "price_pnl": 0.000176,
+     "costs": 0.004926,
+     "pnl": -0.002145
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-07-15T08:00Z",
+     "exit": "2025-07-28T00:00Z",
+     "why": "rebalance",
+     "opened_by": "signal",
+     "days": 12.67,
+     "hours": 304,
+     "funding": 0.009454,
+     "price_pnl": -0.000116,
+     "costs": 0.005674,
+     "pnl": 0.003664
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-07-17T01:00Z",
+     "exit": "2025-09-11T11:00Z",
+     "why": "rebalance",
+     "opened_by": "signal",
+     "days": 56.42,
+     "hours": 1354,
+     "funding": 0.018688,
+     "price_pnl": 0.000404,
+     "costs": 0.005685,
+     "pnl": 0.013406
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-07-28T00:00Z",
+     "exit": "2025-08-03T03:00Z",
+     "why": "signal_exit",
+     "opened_by": "rebalance",
+     "days": 6.12,
+     "hours": 147,
+     "funding": 0.000742,
+     "price_pnl": 0.000215,
+     "costs": 0.00466,
+     "pnl": -0.003704
+    },
+    {
+     "coin": "ETH",
+     "entry": "2025-08-14T06:00Z",
+     "exit": "2025-10-11T04:00Z",
+     "why": "signal_exit",
+     "opened_by": "signal",
+     "days": 57.92,
+     "hours": 1390,
+     "funding": 0.00931,
+     "price_pnl": 0.00038,
+     "costs": 0.004443,
+     "pnl": 0.005247
+    },
+    {
+     "coin": "SOL",
+     "entry": "2025-09-11T11:00Z",
+     "exit": "2025-10-10T23:00Z",
+     "why": "signal_exit",
+     "opened_by": "rebalance",
+     "days": 29.5,
+     "hours": 708,
+     "funding": 0.003776,
+     "price_pnl": 0.003804,
+     "costs": 0.004537,
+     "pnl": 0.003043
+    }
+   ]
+  },
+  "without_best_trade": {
+   "entries": 6,
+   "round_trips": 7,
+   "annualized_on_deployed": 0.038927,
+   "tbill_over_deployed": 0.041583,
+   "excess_on_deployed": -0.002655,
+   "deployed_share": 0.2201
+  },
+  "without_eth": {
+   "entries": 4,
+   "round_trips": 5,
+   "annualized_on_deployed": 0.062828,
+   "tbill_over_deployed": 0.041647,
+   "excess_on_deployed": 0.021181,
+   "deployed_share": 0.2728,
+   "portfolio_return": 0.083746,
+   "tbill_only_return": 0.073161,
+   "years": 1.832,
+   "max_drawdown": 0.0041,
+   "liquidations": 0,
+   "rebalances": 1,
+   "quarters_positive": 7,
+   "quarters_positive_strategy_only": 4,
+   "quarters_total": 7,
+   "quarters": [
+    {
+     "quarter": "2025Q1",
+     "portfolio": 0.009977,
+     "strategy_only": 0.002552
+    },
+    {
+     "quarter": "2025Q2",
+     "portfolio": 0.010058,
+     "strategy_only": 0.003061
+    },
+    {
+     "quarter": "2025Q3",
+     "portfolio": 0.021173,
+     "strategy_only": 0.020216
+    },
+    {
+     "quarter": "2025Q4",
+     "portfolio": 0.01096,
+     "strategy_only": 0.005567
+    },
+    {
+     "quarter": "2026Q1",
+     "portfolio": 0.009046,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q2",
+     "portfolio": 0.009225,
+     "strategy_only": 0.0
+    },
+    {
+     "quarter": "2026Q3",
+     "portfolio": 0.009785,
+     "strategy_only": 0.0
+    }
+   ],
+   "per_sleeve": {
+    "BTC": {
+     "entries": 2,
+     "strategy_pnl": 0.048488,
+     "deployed_share": 0.3959
+    },
+    "SOL": {
+     "entries": 2,
+     "strategy_pnl": 0.014304,
+     "deployed_share": 0.1497
+    }
+   }
+  },
+  "decision": {
+   "checks": {
+    "1_activity": true,
+    "2_excess_on_deployed": false,
+    "3_portfolio_beats_tbills": true,
+    "4_quarters_positive": true,
+    "5_drawdown_and_no_liquidations": true,
+    "6_without_best_trade": false,
+    "7_without_eth": false
+   },
+   "pass": false
+  }
+ }
+}

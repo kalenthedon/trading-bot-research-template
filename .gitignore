@@ -1,0 +1,16 @@
+# Secrets: never commit
+.env
+*.env
+!.env.example
+*.pem
+*.key
+
+# Downloaded market data and bot runtime state
+data/
+bots/*/deployment/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

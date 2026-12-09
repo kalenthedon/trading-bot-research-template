@@ -1,0 +1,438 @@
+{
+ "period": "holdout",
+ "venue": "inverse",
+ "contracts": 138,
+ "stress_2x": {
+  "entries": 34,
+  "capital_years_deployed": 3.1329,
+  "excess_on_deployed": 0.10342658653656815,
+  "excess_ex_best": 0.09726798167823773,
+  "portfolio_end": 1.5964145482527536,
+  "tbill_only_end": 1.218351167421978,
+  "worst_trade_pnl": 0.0016677210573711933,
+  "exit_reasons": {
+   "expiry": 2,
+   "early_exit": 32
+  },
+  "pnl_by_entry_year": {
+   "2021": 0.1983375260075588,
+   "2022": 0.02080570874586479,
+   "2023": 0.02146630628795833,
+   "2024": 0.11950703223930306,
+   "2025": 0.050056308101686806
+  },
+  "rules": {
+   "1_entries_ge_10": true,
+   "2_excess_on_deployed_ge_3pct": true,
+   "3_portfolio_beats_tbill": true,
+   "4_no_liquidation_worst_ge_minus_2pct": true,
+   "5_excess_ex_best_ge_3pct": true
+  },
+  "pass": true,
+  "trades": [
+   {
+    "contract": "ETH-26MAR21",
+    "entry": "2021-01-04",
+    "exit": "2021-03-26",
+    "reason": "expiry",
+    "days": 81.0,
+    "entry_basis": 0.057167,
+    "entry_net": 0.23057,
+    "pnl": 0.012372,
+    "tbill_on_capital": 2.9e-05
+   },
+   {
+    "contract": "BTC-26MAR21",
+    "entry": "2021-01-04",
+    "exit": "2021-03-26",
+    "reason": "expiry",
+    "days": 81.0,
+    "entry_basis": 0.053702,
+    "entry_net": 0.214953,
+    "pnl": 0.011423,
+    "tbill_on_capital": 2.9e-05
+   },
+   {
+    "contract": "BTC-25JUN21",
+    "entry": "2021-01-04",
+    "exit": "2021-05-17",
+    "reason": "early_exit",
+    "days": 133.0,
+    "entry_basis": 0.089328,
+    "entry_net": 0.176831,
+    "pnl": 0.01977,
+    "tbill_on_capital": 3.6e-05
+   },
+   {
+    "contract": "ETH-25JUN21",
+    "entry": "2021-01-04",
+    "exit": "2021-05-23",
+    "reason": "early_exit",
+    "days": 139.0,
+    "entry_basis": 0.091209,
+    "entry_net": 0.180822,
+    "pnl": 0.020094,
+    "tbill_on_capital": 3.6e-05
+   },
+   {
+    "contract": "BTC-24SEP21",
+    "entry": "2021-03-26",
+    "exit": "2021-06-21",
+    "reason": "early_exit",
+    "days": 87.0,
+    "entry_basis": 0.106083,
+    "entry_net": 0.200715,
+    "pnl": 0.025103,
+    "tbill_on_capital": 1.3e-05
+   },
+   {
+    "contract": "ETH-24SEP21",
+    "entry": "2021-03-26",
+    "exit": "2021-06-21",
+    "reason": "early_exit",
+    "days": 87.0,
+    "entry_basis": 0.10049,
+    "entry_net": 0.189499,
+    "pnl": 0.023888,
+    "tbill_on_capital": 1.3e-05
+   },
+   {
+    "contract": "ETH-31DEC21",
+    "entry": "2021-05-17",
+    "exit": "2021-12-04",
+    "reason": "early_exit",
+    "days": 201.0,
+    "entry_basis": 0.096831,
+    "entry_net": 0.14541,
+    "pnl": 0.021941,
+    "tbill_on_capital": 6.4e-05
+   },
+   {
+    "contract": "BTC-31DEC21",
+    "entry": "2021-06-23",
+    "exit": "2021-12-14",
+    "reason": "early_exit",
+    "days": 174.0,
+    "entry_basis": 0.031524,
+    "entry_net": 0.048775,
+    "pnl": 0.005407,
+    "tbill_on_capital": 6.1e-05
+   },
+   {
+    "contract": "ETH-25MAR22",
+    "entry": "2021-05-23",
+    "exit": "2022-01-21",
+    "reason": "early_exit",
+    "days": 243.0,
+    "entry_basis": 0.060236,
+    "entry_net": 0.064693,
+    "pnl": 0.012547,
+    "tbill_on_capital": 9.2e-05
+   },
+   {
+    "contract": "BTC-25MAR22",
+    "entry": "2021-06-23",
+    "exit": "2022-02-08",
+    "reason": "early_exit",
+    "days": 230.0,
+    "entry_basis": 0.054786,
+    "entry_net": 0.064752,
+    "pnl": 0.011174,
+    "tbill_on_capital": 0.000112
+   },
+   {
+    "contract": "ETH-30SEP22",
+    "entry": "2021-12-04",
+    "exit": "2022-05-12",
+    "reason": "early_exit",
+    "days": 159.0,
+    "entry_basis": 0.07841,
+    "entry_net": 0.088099,
+    "pnl": 0.018737,
+    "tbill_on_capital": 0.000429
+   },
+   {
+    "contract": "BTC-30SEP22",
+    "entry": "2021-12-14",
+    "exit": "2022-05-12",
+    "reason": "early_exit",
+    "days": 149.0,
+    "entry_basis": 0.065341,
+    "entry_net": 0.074687,
+    "pnl": 0.015883,
+    "tbill_on_capital": 0.000425
+   },
+   {
+    "contract": "BTC-30DEC22",
+    "entry": "2022-01-21",
+    "exit": "2022-05-12",
+    "reason": "early_exit",
+    "days": 111.0,
+    "entry_basis": 0.060396,
+    "entry_net": 0.057885,
+    "pnl": 0.0131,
+    "tbill_on_capital": 0.0004
+   },
+   {
+    "contract": "ETH-30DEC22",
+    "entry": "2022-02-08",
+    "exit": "2022-06-14",
+    "reason": "early_exit",
+    "days": 126.0,
+    "entry_basis": 0.043836,
+    "entry_net": 0.042493,
+    "pnl": 0.007706,
+    "tbill_on_capital": 0.00064
+   },
+   {
+    "contract": "BTC-29DEC23",
+    "entry": "2023-11-05",
+    "exit": "2023-12-07",
+    "reason": "early_exit",
+    "days": 32.0,
+    "entry_basis": 0.019269,
+    "entry_net": 0.089688,
+    "pnl": 0.001668,
+    "tbill_on_capital": 0.001188
+   },
+   {
+    "contract": "BTC-26JAN24",
+    "entry": "2023-11-27",
+    "exit": "2024-01-11",
+    "reason": "early_exit",
+    "days": 45.0,
+    "entry_basis": 0.020634,
+    "entry_net": 0.089023,
+    "pnl": 0.002304,
+    "tbill_on_capital": 0.001663
+   },
+   {
+    "contract": "ETH-26JAN24",
+    "entry": "2023-12-09",
+    "exit": "2024-01-12",
+    "reason": "early_exit",
+    "days": 34.0,
+    "entry_basis": 0.017473,
+    "entry_net": 0.087242,
+    "pnl": 0.001798,
+    "tbill_on_capital": 0.001256
+   },
+   {
+    "contract": "BTC-29MAR24",
+    "entry": "2023-11-09",
+    "exit": "2024-03-19",
+    "reason": "early_exit",
+    "days": 131.0,
+    "entry_basis": 0.03858,
+    "entry_net": 0.084339,
+    "pnl": 0.006674,
+    "tbill_on_capital": 0.00484
+   },
+   {
+    "contract": "ETH-26APR24",
+    "entry": "2024-03-19",
+    "exit": "2024-04-13",
+    "reason": "early_exit",
+    "days": 25.0,
+    "entry_basis": 0.026445,
+    "entry_net": 0.196383,
+    "pnl": 0.004162,
+    "tbill_on_capital": 0.00092
+   },
+   {
+    "contract": "BTC-28JUN24",
+    "entry": "2023-11-29",
+    "exit": "2024-04-29",
+    "reason": "early_exit",
+    "days": 152.0,
+    "entry_basis": 0.056259,
+    "entry_net": 0.086532,
+    "pnl": 0.009022,
+    "tbill_on_capital": 0.005608
+   },
+   {
+    "contract": "ETH-28JUN24",
+    "entry": "2024-01-11",
+    "exit": "2024-04-29",
+    "reason": "early_exit",
+    "days": 109.0,
+    "entry_basis": 0.060773,
+    "entry_net": 0.118296,
+    "pnl": 0.010802,
+    "tbill_on_capital": 0.004019
+   },
+   {
+    "contract": "ETH-27SEP24",
+    "entry": "2024-01-12",
+    "exit": "2024-05-01",
+    "reason": "early_exit",
+    "days": 110.0,
+    "entry_basis": 0.076387,
+    "entry_net": 0.099194,
+    "pnl": 0.011665,
+    "tbill_on_capital": 0.004056
+   },
+   {
+    "contract": "BTC-27SEP24",
+    "entry": "2024-04-13",
+    "exit": "2024-05-01",
+    "reason": "early_exit",
+    "days": 18.0,
+    "entry_basis": 0.060025,
+    "entry_net": 0.118078,
+    "pnl": 0.007285,
+    "tbill_on_capital": 0.000665
+   },
+   {
+    "contract": "BTC-27SEP24",
+    "entry": "2024-05-06",
+    "exit": "2024-08-04",
+    "reason": "early_exit",
+    "days": 90.0,
+    "entry_basis": 0.040389,
+    "entry_net": 0.087167,
+    "pnl": 0.005934,
+    "tbill_on_capital": 0.003306
+   },
+   {
+    "contract": "ETH-27DEC24",
+    "entry": "2024-05-07",
+    "exit": "2024-08-28",
+    "reason": "early_exit",
+    "days": 113.0,
+    "entry_basis": 0.059986,
+    "entry_net": 0.084208,
+    "pnl": 0.008536,
+    "tbill_on_capital": 0.004122
+   },
+   {
+    "contract": "BTC-27DEC24",
+    "entry": "2024-05-05",
+    "exit": "2024-12-18",
+    "reason": "early_exit",
+    "days": 227.0,
+    "entry_basis": 0.061905,
+    "entry_net": 0.086463,
+    "pnl": 0.012683,
+    "tbill_on_capital": 0.007754
+   },
+   {
+    "contract": "BTC-28MAR25",
+    "entry": "2024-05-04",
+    "exit": "2025-02-17",
+    "reason": "early_exit",
+    "days": 289.0,
+    "entry_basis": 0.082887,
+    "entry_net": 0.08556,
+    "pnl": 0.016899,
+    "tbill_on_capital": 0.009595
+   },
+   {
+    "contract": "ETH-27JUN25",
+    "entry": "2024-12-18",
+    "exit": "2025-03-12",
+    "reason": "early_exit",
+    "days": 84.0,
+    "entry_basis": 0.068923,
+    "entry_net": 0.120246,
+    "pnl": 0.012048,
+    "tbill_on_capital": 0.002483
+   },
+   {
+    "contract": "BTC-27JUN25",
+    "entry": "2024-08-04",
+    "exit": "2025-03-18",
+    "reason": "early_exit",
+    "days": 226.0,
+    "entry_basis": 0.086146,
+    "entry_net": 0.08946,
+    "pnl": 0.016133,
+    "tbill_on_capital": 0.00707
+   },
+   {
+    "contract": "BTC-26SEP25",
+    "entry": "2024-09-28",
+    "exit": "2025-03-28",
+    "reason": "early_exit",
+    "days": 181.0,
+    "entry_basis": 0.08623,
+    "entry_net": 0.080672,
+    "pnl": 0.01336,
+    "tbill_on_capital": 0.005473
+   },
+   {
+    "contract": "BTC-26DEC25",
+    "entry": "2025-02-17",
+    "exit": "2025-10-30",
+    "reason": "early_exit",
+    "days": 255.0,
+    "entry_basis": 0.0784,
+    "entry_net": 0.084699,
+    "pnl": 0.015847,
+    "tbill_on_capital": 0.007387
+   },
+   {
+    "contract": "BTC-27MAR26",
+    "entry": "2025-05-26",
+    "exit": "2025-11-14",
+    "reason": "early_exit",
+    "days": 172.0,
+    "entry_basis": 0.068081,
+    "entry_net": 0.074294,
+    "pnl": 0.011354,
+    "tbill_on_capital": 0.004887
+   },
+   {
+    "contract": "BTC-26JUN26",
+    "entry": "2025-07-14",
+    "exit": "2025-12-16",
+    "reason": "early_exit",
+    "days": 155.0,
+    "entry_basis": 0.076599,
+    "entry_net": 0.074261,
+    "pnl": 0.012047,
+    "tbill_on_capital": 0.004256
+   },
+   {
+    "contract": "BTC-25SEP26",
+    "entry": "2025-09-30",
+    "exit": "2026-02-02",
+    "reason": "early_exit",
+    "days": 125.0,
+    "entry_basis": 0.075557,
+    "entry_net": 0.070523,
+    "pnl": 0.010808,
+    "tbill_on_capital": 0.003226
+   }
+  ]
+ },
+ "base_1x_info": {
+  "entries": 42,
+  "capital_years_deployed": 3.3705,
+  "excess_on_deployed": 0.10756738555923875,
+  "excess_ex_best": 0.10174230387041754,
+  "portfolio_end": 1.638993857655003,
+  "tbill_only_end": 1.218351167421978,
+  "worst_trade_pnl": 0.0008691808285082485,
+  "exit_reasons": {
+   "expiry": 6,
+   "early_exit": 36
+  },
+  "pnl_by_entry_year": {
+   "2021": 0.19264634865073268,
+   "2022": 0.03929252766303821,
+   "2023": 0.027868174313700603,
+   "2024": 0.13578761810126266,
+   "2025": 0.06388882739250823
+  },
+  "rules": {
+   "1_entries_ge_10": true,
+   "2_excess_on_deployed_ge_3pct": true,
+   "3_portfolio_beats_tbill": true,
+   "4_no_liquidation_worst_ge_minus_2pct": true,
+   "5_excess_ex_best_ge_3pct": true
+  },
+  "pass": true
+ },
+ "pass": true
+}

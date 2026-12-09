@@ -1,0 +1,18 @@
+[Unit]
+Description=Basis carry v1 rung-1 mechanics drill (Deribit testnet)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/trading-bot-template/bots/basis-carry
+Environment=PYTHONPATH=src:/opt/trading-bot-template
+EnvironmentFile=/etc/trading-bot/basis-carry.env
+ExecStart=/usr/bin/python3 -m basis_carry.runner drill
+TimeoutStartSec=180
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/trading-bot-template/bots/basis-carry/deployment
