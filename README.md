@@ -10,6 +10,12 @@ examples: **nine pre-registered tests, eight failures, one pass**, and the testn
 > exchange **testnet** (fake money) and refuses to connect to a live exchange. Trading real money is risky, and it is
 > your responsibility to check that a venue is legal where you live.
 
+## New here? Start with the tutorial
+
+[`tutorial/`](tutorial/README.md) walks you through a complete first study in an afternoon: a BTC moving-average
+crossover that returns +25% a year and still **fails** its pre-registered rules. About 1 MB of data, no extra
+packages.
+
 ## The process in one page
 
 1. **Write the rules down first.** Before looking at the data, write the exact entry, exit, costs, test periods and
@@ -29,6 +35,7 @@ Details: [docs/01-research-process.md](docs/01-research-process.md) and
 
 | Path | What it is |
 |---|---|
+| `tutorial/` | A step-by-step first study with exercises (start here) |
 | `docs/` | The research process, the paper → live ladder, safety and secrets, and the case studies |
 | `templates/` | Blank registration and result files to copy for your own study |
 | `research/` | Three worked studies with their backtest code, data downloaders and tests |
@@ -51,6 +58,10 @@ Needs Python 3.11 or newer. No packages beyond the standard library.
 
 ```bash
 python3 -m unittest discover -s research -t . -p "test_*.py"
+```
+
+```bash
+python3 -m unittest discover -s tutorial -t . -p "test_*.py"
 ```
 
 ```bash
