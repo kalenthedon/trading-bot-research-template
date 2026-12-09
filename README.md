@@ -85,3 +85,7 @@ hashes so you can prove the data didn't change.
 - Never commit API keys, wallet keys or `.env` files. See [docs/03-safety-and-secrets.md](docs/03-safety-and-secrets.md).
 - Use trade-only API keys with no withdrawal permission.
 - The example bot's client refuses any URL except the exchange testnet.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The software is provided as is, without warranty; see the disclaimer above.
