@@ -36,7 +36,7 @@ Details: [docs/01-research-process.md](docs/01-research-process.md) and
 | Path | What it is |
 |---|---|
 | `tutorial/` | A step-by-step first study with exercises (start here) |
-| `docs/` | The research process, the paper → live ladder, safety and secrets, the case studies, and how this repo was built with AI |
+| `docs/` | The research process, the paper → live ladder, safety and secrets, the case studies, risk and sizing, and how this repo was built with AI |
 | `templates/` | Blank registration and result files, an AI rules file and a handoff doc to copy |
 | `research/` | Three worked studies with their backtest code, data downloaders and tests |
 | `research/studies/` | The original registration and result write-ups for those studies |
@@ -96,6 +96,7 @@ hashes so you can prove the data didn't change.
 
 - Never commit API keys, wallet keys or `.env` files. See [docs/03-safety-and-secrets.md](docs/03-safety-and-secrets.md).
 - Run `python3 tools/secret_scan.py .` before sharing or publishing.
+- Sizing, liquidation and the bot's hard limits: [docs/06-risk-and-sizing.md](docs/06-risk-and-sizing.md).
 - Working with an AI assistant? See [docs/05-ai-assisted-coding.md](docs/05-ai-assisted-coding.md).
 - Use trade-only API keys with no withdrawal permission.
 - The example bot's client refuses any URL except the exchange testnet.
