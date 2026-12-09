@@ -1,0 +1,124 @@
+{
+ "period": "design",
+ "start": "2018-01-01",
+ "end": "2021-12-31",
+ "base_1x": {
+  "round_trips": 7,
+  "final_equity": 3.198984,
+  "annualized_return": 0.337108,
+  "tbill_annualized": 0.011269,
+  "max_drawdown": 0.656056,
+  "annualized_without_best_trade": -0.073734,
+  "share_of_days_in_btc": 0.5514,
+  "halves": [
+   {
+    "from": "2018-01-01",
+    "to": "2021-12-31",
+    "strategy_growth": 3.198984,
+    "tbill_growth": 1.045877
+   }
+  ],
+  "trades": [
+   {
+    "entry": "2018-01-02",
+    "exit": "2018-02-03",
+    "return": -0.338938
+   },
+   {
+    "entry": "2018-05-06",
+    "exit": "2018-05-23",
+    "return": -0.193713
+   },
+   {
+    "entry": "2018-08-03",
+    "exit": "2018-08-14",
+    "return": -0.172235
+   },
+   {
+    "entry": "2019-02-27",
+    "exit": "2019-09-07",
+    "return": 1.695459
+   },
+   {
+    "entry": "2020-01-20",
+    "exit": "2020-03-15",
+    "return": -0.407362
+   },
+   {
+    "entry": "2020-05-08",
+    "exit": "2021-05-18",
+    "return": 3.346705
+   },
+   {
+    "entry": "2021-08-10",
+    "exit": "2021-12-11",
+    "return": 0.016224
+   }
+  ]
+ },
+ "stress_2x": {
+  "round_trips": 7,
+  "final_equity": 3.132357,
+  "annualized_return": 0.330096,
+  "tbill_annualized": 0.011269,
+  "max_drawdown": 0.658677,
+  "annualized_without_best_trade": -0.077899,
+  "share_of_days_in_btc": 0.5514,
+  "halves": [
+   {
+    "from": "2018-01-01",
+    "to": "2021-12-31",
+    "strategy_growth": 3.132357,
+    "tbill_growth": 1.045877
+   }
+  ],
+  "trades": [
+   {
+    "entry": "2018-01-02",
+    "exit": "2018-02-03",
+    "return": -0.340923
+   },
+   {
+    "entry": "2018-05-06",
+    "exit": "2018-05-23",
+    "return": -0.196134
+   },
+   {
+    "entry": "2018-08-03",
+    "exit": "2018-08-14",
+    "return": -0.17472
+   },
+   {
+    "entry": "2019-02-27",
+    "exit": "2019-09-07",
+    "return": 1.687366
+   },
+   {
+    "entry": "2020-01-20",
+    "exit": "2020-03-15",
+    "return": -0.409141
+   },
+   {
+    "entry": "2020-05-08",
+    "exit": "2021-05-18",
+    "return": 3.333655
+   },
+   {
+    "entry": "2021-08-10",
+    "exit": "2021-12-11",
+    "return": 0.013173
+   }
+  ],
+  "decision": {
+   "hurdle": 0.041269,
+   "checks": {
+    "1_activity": false,
+    "2_beats_tbill_plus_3pct": true,
+    "3_max_drawdown": false,
+    "4_without_best_trade": false,
+    "5_both_halves_beat_tbills": true
+   },
+   "pass": false
+  }
+ }
+}

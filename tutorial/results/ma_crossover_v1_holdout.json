@@ -1,0 +1,156 @@
+{
+ "period": "holdout",
+ "start": "2022-01-01",
+ "end": "2025-12-31",
+ "base_1x": {
+  "round_trips": 9,
+  "final_equity": 2.517332,
+  "annualized_return": 0.259408,
+  "tbill_annualized": 0.042203,
+  "max_drawdown": 0.397761,
+  "annualized_without_best_trade": 0.031342,
+  "share_of_days_in_btc": 0.5308,
+  "halves": [
+   {
+    "from": "2022-01-01",
+    "to": "2023-12-31",
+    "strategy_growth": 1.386393,
+    "tbill_growth": 1.075414
+   },
+   {
+    "from": "2024-01-01",
+    "to": "2025-12-31",
+    "strategy_growth": 1.815742,
+    "tbill_growth": 1.09719
+   }
+  ],
+  "trades": [
+   {
+    "entry": "2022-03-31",
+    "exit": "2022-04-26",
+    "return": -0.143688
+   },
+   {
+    "entry": "2023-01-18",
+    "exit": "2023-06-07",
+    "return": 0.28469
+   },
+   {
+    "entry": "2023-06-30",
+    "exit": "2023-08-22",
+    "return": -0.14447
+   },
+   {
+    "entry": "2023-10-21",
+    "exit": "2024-05-16",
+    "return": 1.224811
+   },
+   {
+    "entry": "2024-05-22",
+    "exit": "2024-06-27",
+    "return": -0.13494
+   },
+   {
+    "entry": "2024-07-31",
+    "exit": "2024-08-08",
+    "return": -0.16951
+   },
+   {
+    "entry": "2024-09-29",
+    "exit": "2025-02-20",
+    "return": 0.463067
+   },
+   {
+    "entry": "2025-05-04",
+    "exit": "2025-09-08",
+    "return": 0.155939
+   },
+   {
+    "entry": "2025-09-20",
+    "exit": "2025-10-23",
+    "return": -0.072535
+   }
+  ]
+ },
+ "stress_2x": {
+  "round_trips": 9,
+  "final_equity": 2.450124,
+  "annualized_return": 0.250923,
+  "tbill_annualized": 0.042203,
+  "max_drawdown": 0.403169,
+  "annualized_without_best_trade": 0.025163,
+  "share_of_days_in_btc": 0.5308,
+  "halves": [
+   {
+    "from": "2022-01-01",
+    "to": "2023-12-31",
+    "strategy_growth": 1.371879,
+    "tbill_growth": 1.075414
+   },
+   {
+    "from": "2024-01-01",
+    "to": "2025-12-31",
+    "strategy_growth": 1.785962,
+    "tbill_growth": 1.09719
+   }
+  ],
+  "trades": [
+   {
+    "entry": "2022-03-31",
+    "exit": "2022-04-26",
+    "return": -0.146259
+   },
+   {
+    "entry": "2023-01-18",
+    "exit": "2023-06-07",
+    "return": 0.280833
+   },
+   {
+    "entry": "2023-06-30",
+    "exit": "2023-08-22",
+    "return": -0.147038
+   },
+   {
+    "entry": "2023-10-21",
+    "exit": "2024-05-16",
+    "return": 1.218132
+   },
+   {
+    "entry": "2024-05-22",
+    "exit": "2024-06-27",
+    "return": -0.137537
+   },
+   {
+    "entry": "2024-07-31",
+    "exit": "2024-08-08",
+    "return": -0.172003
+   },
+   {
+    "entry": "2024-09-29",
+    "exit": "2025-02-20",
+    "return": 0.458674
+   },
+   {
+    "entry": "2025-05-04",
+    "exit": "2025-09-08",
+    "return": 0.152469
+   },
+   {
+    "entry": "2025-09-20",
+    "exit": "2025-10-23",
+    "return": -0.07532
+   }
+  ],
+  "decision": {
+   "hurdle": 0.072203,
+   "checks": {
+    "1_activity": true,
+    "2_beats_tbill_plus_3pct": true,
+    "3_max_drawdown": false,
+    "4_without_best_trade": false,
+    "5_both_halves_beat_tbills": true
+   },
+   "pass": false
+  }
+ }
+}
