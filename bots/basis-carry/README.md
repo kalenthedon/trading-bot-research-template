@@ -1,7 +1,7 @@
 # Basis carry v1: ladder rung 1 (Deribit testnet)
 
 The strategy passed its pre-registered holdout (`research/studies/basis-carry-v1-result.md`). This runner is **rung 1** of
-`docs/02-paper-to-live-ladder.md`: real orders on the **Deribit testnet** to prove the mechanics. No real money is
+the paper → live ladder (Academy module 07): real orders on the **Deribit testnet** to prove the mechanics. No real money is
 involved. The client refuses mainnet; rung 2 needs a deliberate code change and written owner approval.
 
 ## What it does

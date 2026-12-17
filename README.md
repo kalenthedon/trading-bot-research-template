@@ -10,7 +10,13 @@ examples: **nine pre-registered tests, eight failures, one pass**, and the testn
 > exchange **testnet** (fake money) and refuses to connect to a live exchange. Trading real money is risky, and it is
 > your responsibility to check that a venue is legal where you live.
 
-## New here? Start with the tutorial
+## New here? Start here
+
+Read [docs/00-start-here.md](docs/00-start-here.md) first (about 20 minutes): how to use the repo, what it won't do
+for you, and the safety rules. Then [docs/01-research-process.md](docs/01-research-process.md) explains why most
+backtests lie and the process that stops them.
+
+### Then the tutorial
 
 [`tutorial/`](tutorial/README.md) walks you through a complete first study in an afternoon: a BTC moving-average
 crossover that returns +25% a year and still **fails** its pre-registered rules. About 1 MB of data, no extra
@@ -28,16 +34,16 @@ packages.
    down.
 6. **Climb the ladder.** A pass earns testnet, then tiny real size, then more, with hard limits enforced in code.
 
-Details: [docs/01-research-process.md](docs/01-research-process.md) and
-[docs/02-paper-to-live-ladder.md](docs/02-paper-to-live-ladder.md).
+Details: [docs/01-research-process.md](docs/01-research-process.md). The full ladder, risk and sizing, and the AI
+workflow are taught in the [Learn To Use Time Academy](https://www.learntousetime.com/algo).
 
 ## What's inside
 
 | Path | What it is |
 |---|---|
 | `tutorial/` | A step-by-step first study with exercises (start here) |
-| `docs/` | The research process, the paper → live ladder, safety and secrets, the case studies, risk and sizing, and how this repo was built with AI |
-| `templates/` | Blank registration and result files, an AI rules file and a handoff doc to copy |
+| `docs/` | Start here (orientation and safety), the research process, safety and secrets, and the case studies |
+| `templates/` | Blank registration and result files to copy |
 | `research/` | Three worked studies with their backtest code, data downloaders and tests |
 | `research/studies/` | The original registration and result write-ups for those studies |
 | `bots/basis-carry/` | A testnet-only two-leg bot with a kill switch, loss cap and stale-data stop |
@@ -96,8 +102,7 @@ hashes so you can prove the data didn't change.
 
 - Never commit API keys, wallet keys or `.env` files. See [docs/03-safety-and-secrets.md](docs/03-safety-and-secrets.md).
 - Run `python3 tools/secret_scan.py .` before sharing or publishing.
-- Sizing, liquidation and the bot's hard limits: [docs/06-risk-and-sizing.md](docs/06-risk-and-sizing.md).
-- Working with an AI assistant? See [docs/05-ai-assisted-coding.md](docs/05-ai-assisted-coding.md).
+- Sizing, liquidation, the bot's hard limits and the AI workflow are covered in the [Academy](https://www.learntousetime.com/algo).
 - Use trade-only API keys with no withdrawal permission.
 - The example bot's client refuses any URL except the exchange testnet.
 
